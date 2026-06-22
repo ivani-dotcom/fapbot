@@ -1,0 +1,10 @@
+.env
+data/db.json
+data/users_map.json
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
